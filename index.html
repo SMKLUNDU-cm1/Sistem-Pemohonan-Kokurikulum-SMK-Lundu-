@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Permohonan Unit Kokurikulum | SMK Lundu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img id="logo" alt="Logo SMK Lundu" referrerpolicy="no-referrer">
+  <div>
+    <h1>SMK Lundu</h1>
+    <p>Permohonan Unit Kokurikulum &middot; Tingkatan 1, 2027</p>
+  </div>
+</header>
+
+<main>
+  <div id="ditutup" class="mesej amaran" hidden>Permohonan telah <b>ditutup</b>. Anda hanya boleh menyemak permohonan yang telah dihantar.</div>
+
+  <section class="kad">
+    <h2>1. Cari nama anda</h2>
+    <label for="kelas">Kelas</label>
+    <select id="kelas" disabled><option value="">Memuatkan…</option></select>
+    <label for="nama">Nama pelajar</label>
+    <select id="nama" disabled><option value="">Pilih kelas dahulu</option></select>
+  </section>
+
+  <div id="mesej" class="mesej" role="alert" hidden></div>
+
+  <section id="ringkasan" class="kad" hidden></section>
+
+  <form id="borang" hidden>
+    <section class="kad">
+      <h2>2. Buat pilihan</h2>
+      <p class="nota">Pilih 3 unit yang berbeza bagi setiap kategori, mengikut keutamaan.</p>
+      <div id="kategori"></div>
+    </section>
+
+    <div class="makluman">
+      <b>Makluman penting</b>
+      <p>Borang ini merupakan <b>permohonan sahaja</b> dan bukan jaminan penempatan. Sekiranya tiada kekosongan dalam unit yang dipilih, pelajar akan ditempatkan di unit kokurikulum lain yang masih mempunyai kekosongan.</p>
+      <label class="semak"><input type="checkbox" id="faham" required> Saya telah membaca dan memahami makluman ini.</label>
+    </div>
+
+    <button type="submit" class="btn utama" id="btnHantar">Hantar Permohonan</button>
+    <button type="button" class="btn" id="btnBatal" hidden>Batal perubahan</button>
+  </form>
+</main>
+
+<footer><a href="admin.html">Menu Admin</a></footer>
+<div id="sibuk" class="sibuk" hidden><span></span>Sila tunggu…</div>
+
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
